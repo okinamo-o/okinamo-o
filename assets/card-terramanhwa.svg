@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 256" width="412" height="256" role="img" aria-labelledby="tm-title tm-desc">
+  <title id="tm-title">03 // TerraManhwa — Distributed Worker Pipeline &amp; Reader Platform</title>
+  <desc id="tm-desc">Full-stack digital reading platform powered by Node.js, Express, BullMQ and Redis concurrent workers, MongoDB atomic chapter persistence, and Double-Submit Cookie CSRF hardening.</desc>
+
+  <defs>
+    <linearGradient id="tm-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0C0F15"/>
+      <stop offset="100%" stop-color="#090B10"/>
+    </linearGradient>
+    <clipPath id="tm-clip">
+      <rect x="0.5" y="0.5" width="411" height="255" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#tm-clip)">
+    <rect x="0" y="0" width="412" height="256" fill="url(#tm-bg)"/>
+
+    <!-- Top Ledger -->
+    <rect x="0" y="0" width="412" height="38" fill="#080A0E" fill-opacity="0.65"/>
+    <line x1="0" y1="38" x2="412" y2="38" stroke="#1B212C" stroke-width="1"/>
+    <text x="24" y="23" fill="#8B95A5" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.6">03 // DISTRIBUTED PIPELINE</text>
+    <circle cx="344" cy="19.5" r="3" fill="#3FB984"/>
+    <text x="388" y="23" text-anchor="end" fill="#A7B0BE" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="1.2">LIVE</text>
+
+    <!-- Subtle Custom Vector Motif: BullMQ / Redis Concurrent Worker DAG -->
+    <g transform="translate(332, 62)" opacity="0.75">
+      <rect x="0" y="2" width="12" height="9" rx="2" fill="none" stroke="#222B3B" stroke-width="1.1"/>
+      <rect x="0" y="16" width="12" height="9" rx="2" fill="none" stroke="#E5A93C" stroke-opacity="0.5" stroke-width="1.1"/>
+      <rect x="0" y="30" width="12" height="9" rx="2" fill="none" stroke="#222B3B" stroke-width="1.1"/>
+      <path d="M12 6.5 L28 20.5 M12 20.5 L28 20.5 M12 34.5 L28 20.5" fill="none" stroke="#222B3B" stroke-width="1"/>
+      <circle cx="34" cy="20.5" r="6" fill="#111620" stroke="#E5A93C" stroke-opacity="0.65" stroke-width="1.2"/>
+      <circle cx="34" cy="20.5" r="2" fill="#E5A93C"/>
+    </g>
+
+    <!-- Title & Domain Subtitle -->
+    <text x="24" y="76" fill="#F3F5F8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.3">TerraManhwa</text>
+    <text x="24" y="98" fill="#E5A93C" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.2" font-weight="600">Asynchronous BullMQ Ingestion &amp; Reader Architecture</text>
+
+    <!-- 3-Line Authentic Summary -->
+    <text x="24" y="128" fill="#A3ACB9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.6">Full-stack publishing engine running concurrent</text>
+    <text x="24" y="148" fill="#A3ACB9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.6">BullMQ + Redis workers, self-healing cron catalog</text>
+    <text x="24" y="168" fill="#A3ACB9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.6">repair jobs, and Double-Submit CSRF protection.</text>
+
+    <!-- Footer Divider & Verified Stack -->
+    <line x1="24" y1="202" x2="388" y2="202" stroke="#1A202B" stroke-width="1"/>
+    <text x="24" y="229" fill="#6E7889" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5">Node.js · Express · BullMQ · Redis · MongoDB</text>
+
+    <!-- Vector Arrow Badge -->
+    <rect x="364" y="213" width="24" height="24" rx="5" fill="#131822" stroke="#252E3E" stroke-width="1"/>
+    <path d="M372.5 228.5 L379.5 221.5 M374 221.5 H379.5 V227" fill="none" stroke="#E5A93C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="411" height="255" rx="10" fill="none" stroke="#212733" stroke-width="1"/>
+</svg>

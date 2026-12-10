@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 316" width="846" height="316" role="img" aria-labelledby="arch-title arch-desc">
+  <title id="arch-title">03 // Technical Architecture &amp; Engineering Doctrine</title>
+  <desc id="arch-desc">Four-pillar capability matrix spanning Systems &amp; Browser Internals, Frontend &amp; Real-Time UI, Distributed Backends &amp; Data, and Defensive Security &amp; Release Engineering.</desc>
+
+  <defs>
+    <linearGradient id="a-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0E14"/>
+      <stop offset="100%" stop-color="#090B10"/>
+    </linearGradient>
+    <clipPath id="a-clip">
+      <rect x="0.5" y="0.5" width="845" height="315" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#a-clip)">
+    <rect x="0" y="0" width="846" height="316" fill="url(#a-bg)"/>
+
+    <!-- Top Header Ledger -->
+    <rect x="0" y="0" width="846" height="42" fill="#080A0E" fill-opacity="0.7"/>
+    <line x1="0" y1="42" x2="846" y2="42" stroke="#1C222D" stroke-width="1"/>
+    <rect x="24" y="18.5" width="5" height="5" rx="1" fill="#E5A93C"/>
+    <text x="38" y="25.5" fill="#E6EAF0" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2.2">03 // TECHNICAL ARCHITECTURE</text>
+    <text x="822" y="25.5" text-anchor="end" fill="#657080" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" letter-spacing="1.5">VERIFIED PRODUCTION STACK</text>
+
+    <!-- 4 Column Dividers -->
+    <line x1="216" y1="42" x2="216" y2="232" stroke="#181E28" stroke-width="1"/>
+    <line x1="426" y1="42" x2="426" y2="232" stroke="#181E28" stroke-width="1"/>
+    <line x1="636" y1="42" x2="636" y2="232" stroke="#181E28" stroke-width="1"/>
+
+    <!-- Column 1: Systems & Native -->
+    <text x="26" y="72" fill="#E5A93C" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.5">I · SYSTEMS &amp; NATIVE</text>
+    <text x="26" y="100" fill="#E6EAF0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">C++ (Chromium 134)</text>
+    <text x="26" y="124" fill="#A3ACB9" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.2">Win32 &amp; AppContainer</text>
+    <text x="26" y="148" fill="#A3ACB9" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.2">Process Scheduling</text>
+    <text x="26" y="172" fill="#A3ACB9" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.2">Python Build Tooling</text>
+    <text x="26" y="196" fill="#A3ACB9" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.2">MSVC · Ninja · Winget</text>
+
+    <!-- Column 2: Application & UI -->
+    <text x="236" y="72" fill="#E5A93C" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.5">II · FRONTEND &amp; STATE</text>
+    <text x="236" y="100" fill="#E6EAF0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">TypeScript 5/6 &amp; JS</text>
+    <text x="236" y="124" fill="#A3ACB9" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.2">React 19 &amp; Next.js 15/16</text>
+    <text x="236" y="148" fill="#A3ACB9" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.2">Vite &amp; Tailwind CSS 4</text>
+    <text x="236" y="172" fill="#A3ACB9" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.2">Zustand &amp; TanStack Query</text>
+    <text x="236" y="196" fill="#A3ACB9" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.2">IndexedDB &amp; RTL/LTR UI</text>
+
+    <!-- Column 3: Backend & Data -->
+    <text x="446" y="72" fill="#E5A93C" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.5">III · BACKEND &amp; DATA</text>
+    <text x="446" y="100" fill="#E6EAF0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Node.js &amp; Express APIs</text>
+    <text x="446" y="124" fill="#A3ACB9" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.2">BullMQ &amp; Redis Queues</text>
+    <text x="446" y="148" fill="#A3ACB9" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.2">PostgreSQL &amp; Prisma ORM</text>
+    <text x="446" y="172" fill="#A3ACB9" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.2">MongoDB &amp; Mongoose</text>
+    <text x="446" y="196" fill="#A3ACB9" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.2">Cron Ingestion Workers</text>
+
+    <!-- Column 4: Security & Ops -->
+    <text x="656" y="72" fill="#E5A93C" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.5">IV · SECURITY &amp; OPS</text>
+    <text x="656" y="100" fill="#E6EAF0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">SSRF Subnet Filtering</text>
+    <text x="656" y="124" fill="#A3ACB9" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.2">Double-Submit CSRF</text>
+    <text x="656" y="148" fill="#A3ACB9" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.2">eTLD+1 Farbling Seeds</text>
+    <text x="656" y="172" fill="#A3ACB9" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.2">Win32k Syscall Guards</text>
+    <text x="656" y="196" fill="#A3ACB9" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.2">Sentry &amp; Clerk Auth</text>
+
+    <!-- Bottom Engineering Doctrine Bar -->
+    <line x1="0" y1="232" x2="846" y2="232" stroke="#1C222D" stroke-width="1"/>
+    <rect x="0" y="233" width="846" height="83" fill="#080A0E" fill-opacity="0.65"/>
+
+    <rect x="26" y="248" width="3" height="54" rx="1.5" fill="#E5A93C"/>
+    <text x="42" y="260" fill="#657080" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.6" font-weight="700" letter-spacing="1.8">ENGINEERING DOCTRINE</text>
+    <text x="42" y="280" fill="#D5DCE6" font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic" font-size="13.6">“Never treat the runtime as a black box—drop into the engine when abstractions leak,</text>
+    <text x="42" y="299" fill="#D5DCE6" font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic" font-size="13.6">harden every external boundary, and ship software that feels immediate.”</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="845" height="315" rx="12" fill="none" stroke="#212733" stroke-width="1"/>
+</svg>

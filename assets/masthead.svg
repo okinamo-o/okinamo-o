@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 312" width="846" height="312" role="img" aria-labelledby="masthead-title masthead-desc">
+  <title id="masthead-title">Louay Hamdi — Systems &amp; Full-Stack Software Engineer</title>
+  <desc id="masthead-desc">Editorial engineering monograph masthead for Louay Hamdi (@okinamo-o), highlighting browser internals, C++ systems engineering, and full-stack TypeScript architectures.</desc>
+
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0D12"/>
+      <stop offset="55%" stop-color="#0E1219"/>
+      <stop offset="100%" stop-color="#090B0F"/>
+    </linearGradient>
+
+    <radialGradient id="amber-glow" cx="84%" cy="44%" r="42%">
+      <stop offset="0%" stop-color="#E5A93C" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#E5A93C" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#0B0D12" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="top-specular" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#212733" stop-opacity="0.4"/>
+      <stop offset="28%" stop-color="#E5A93C" stop-opacity="0.55"/>
+      <stop offset="65%" stop-color="#4A5568" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#212733" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <linearGradient id="ring-amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E5A93C" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#E5A93C" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#657080" stop-opacity="0.12"/>
+    </linearGradient>
+
+    <pattern id="micro-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#161B24" stroke-width="0.75"/>
+    </pattern>
+
+    <clipPath id="plate-clip">
+      <rect x="0.5" y="0.5" width="845" height="311" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#plate-clip)">
+    <!-- Base Obsidian Canvas -->
+    <rect x="0" y="0" width="846" height="312" fill="url(#bg-grad)"/>
+    <rect x="460" y="38" width="386" height="206" fill="url(#micro-grid)" opacity="0.65"/>
+    <rect x="0" y="0" width="846" height="312" fill="url(#amber-glow)"/>
+
+    <!-- Top Technical Ledger Bar -->
+    <rect x="0" y="0" width="846" height="40" fill="#080A0E" fill-opacity="0.65"/>
+    <line x1="0" y1="40" x2="846" y2="40" stroke="#1C222D" stroke-width="1"/>
+
+    <rect x="36" y="17" width="6" height="6" rx="1" fill="#E5A93C"/>
+    <text x="52" y="24" fill="#8B95A5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', 'Segoe UI Mono', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="2">00 // ENGINEERING MONOGRAPH</text>
+
+    <text x="810" y="24" text-anchor="end" fill="#657080" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', 'Segoe UI Mono', Consolas, monospace" font-size="10.5" letter-spacing="1.5">TUNISIA  ·  @OKINAMO-O  ·  2026</text>
+
+    <!-- Right-Side Bespoke Vector Illustration: Precision Engine Aperture & Multi-Process Schematic -->
+    <g transform="translate(706, 142)">
+      <!-- Outer calibrated coordinate rings -->
+      <circle cx="0" cy="0" r="82" fill="none" stroke="#1E2533" stroke-width="1"/>
+      <circle cx="0" cy="0" r="66" fill="none" stroke="url(#ring-amber)" stroke-width="1.2" stroke-dasharray="6 4"/>
+      <circle cx="0" cy="0" r="48" fill="#0D1118" fill-opacity="0.85" stroke="#283142" stroke-width="1"/>
+      <circle cx="0" cy="0" r="30" fill="none" stroke="#E5A93C" stroke-width="1" stroke-opacity="0.45"/>
+
+      <!-- Precision crosshair & axis ticks -->
+      <line x1="-96" y1="0" x2="-72" y2="0" stroke="#2A3344" stroke-width="1"/>
+      <line x1="72" y1="0" x2="96" y2="0" stroke="#2A3344" stroke-width="1"/>
+      <line x1="0" y1="-92" x2="0" y2="-72" stroke="#2A3344" stroke-width="1"/>
+      <line x1="0" y1="72" x2="0" y2="92" stroke="#2A3344" stroke-width="1"/>
+
+      <!-- Isometric Layered Stack Planes inside Aperture -->
+      <polygon points="0,-22 26,-9 0,4 -26,-9" fill="#151C28" stroke="#E5A93C" stroke-width="1.2"/>
+      <polyline points="-26,1 0,14 26,1" fill="none" stroke="#7D8899" stroke-width="1.2"/>
+      <polyline points="-26,11 0,24 26,11" fill="none" stroke="#495365" stroke-width="1.2"/>
+
+      <!-- Orbital process telemetry nodes -->
+      <circle cx="46.8" cy="-46.8" r="3.2" fill="#E5A93C"/>
+      <circle cx="-57.2" cy="33" r="2.5" fill="#8B95A5"/>
+      <circle cx="0" cy="-82" r="2.2" fill="#E5A93C" fill-opacity="0.7"/>
+      <circle cx="66" cy="0" r="2" fill="#657080"/>
+
+      <!-- Subtle technical coordinate readout -->
+      <text x="0" y="61" text-anchor="middle" fill="#657080" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" letter-spacing="1.6">SYS · ENGINE · UI</text>
+    </g>
+
+    <!-- Primary Editorial Lockup (Strictly bounded x=36..565) -->
+    <text x="36" y="80" fill="#E5A93C" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="600" letter-spacing="2.4">SYSTEMS &amp; FULL-STACK SOFTWARE ENGINEER</text>
+
+    <text x="34" y="130" fill="#F3F5F8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">LOUAY HAMDI</text>
+
+    <!-- Accent Rule -->
+    <line x1="36" y1="148" x2="92" y2="148" stroke="#E5A93C" stroke-width="2"/>
+    <line x1="98" y1="148" x2="240" y2="148" stroke="#222936" stroke-width="1"/>
+
+    <!-- Engineering Identity Statement -->
+    <text x="36" y="176" fill="#C9D1DC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">Architecting across the full stack—from <tspan fill="#F3F5F8" font-weight="600">C++ Chromium browser internals</tspan> and</text>
+    <text x="36" y="198" fill="#C9D1DC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">Win32 sandboxed runtimes to <tspan fill="#F3F5F8" font-weight="600">real-time TypeScript products</tspan> and worker pipelines.</text>
+    <text x="36" y="222" fill="#6E7889" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="11.5">Own the runtime below the abstraction. Harden the boundary. Ship the product.</text>
+
+    <!-- Bottom 4-Cell Telemetry Strip -->
+    <rect x="0" y="246" width="846" height="66" fill="#080A0E" fill-opacity="0.72"/>
+    <line x1="0" y1="246" x2="846" y2="246" stroke="#1C222D" stroke-width="1"/>
+
+    <!-- Vertical cell dividers -->
+    <line x1="226" y1="246" x2="226" y2="312" stroke="#181E28" stroke-width="1"/>
+    <line x1="448" y1="246" x2="448" y2="312" stroke="#181E28" stroke-width="1"/>
+    <line x1="662" y1="246" x2="662" y2="312" stroke="#181E28" stroke-width="1"/>
+
+    <!-- Cell 1 -->
+    <text x="36" y="269" fill="#657080" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.6">SPECIALIZATION</text>
+    <text x="36" y="291" fill="#E6EAF0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Browser &amp; Product Systems</text>
+
+    <!-- Cell 2 -->
+    <text x="246" y="269" fill="#657080" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.6">CORE LANGUAGES</text>
+    <text x="246" y="291" fill="#E6EAF0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600">C++ · TypeScript · Python · JS</text>
+
+    <!-- Cell 3 -->
+    <text x="468" y="269" fill="#657080" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.6">FLAGSHIP ENGINE</text>
+    <text x="468" y="291" fill="#E6EAF0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Velox Chromium 134</text>
+
+    <!-- Cell 4 -->
+    <text x="682" y="269" fill="#657080" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.6">SHIPPED ARTIFACTS</text>
+    <circle cx="687" cy="287" r="3.5" fill="#3FB984"/>
+    <text x="697" y="291" fill="#E6EAF0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600">11 Native · 5 Web</text>
+
+    <!-- Top Specular Edge Highlight -->
+    <line x1="12" y1="1" x2="834" y2="1" stroke="url(#top-specular)" stroke-width="1.5"/>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="0.5" y="0.5" width="845" height="311" rx="12" fill="none" stroke="#212733" stroke-width="1"/>
+</svg>

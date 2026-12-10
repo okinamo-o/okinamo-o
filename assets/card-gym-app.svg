@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 256" width="412" height="256" role="img" aria-labelledby="ga-title ga-desc">
+  <title id="ga-title">04 // Gym App — Biomechanical Routine Architect &amp; Relational Platform</title>
+  <desc id="ga-desc">Next.js 16 strength-training platform featuring a deterministic biomechanical movement-slot engine across 870+ exercises, interactive SVG anatomy mapping, and Prisma + Supabase PostgreSQL persistence.</desc>
+
+  <defs>
+    <linearGradient id="ga-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0C0F15"/>
+      <stop offset="100%" stop-color="#090B10"/>
+    </linearGradient>
+    <clipPath id="ga-clip">
+      <rect x="0.5" y="0.5" width="411" height="255" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#ga-clip)">
+    <rect x="0" y="0" width="412" height="256" fill="url(#ga-bg)"/>
+
+    <!-- Top Ledger -->
+    <rect x="0" y="0" width="412" height="38" fill="#080A0E" fill-opacity="0.65"/>
+    <line x1="0" y1="38" x2="412" y2="38" stroke="#1B212C" stroke-width="1"/>
+    <text x="24" y="23" fill="#8B95A5" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.6">04 // DOMAIN &amp; RELATIONAL APP</text>
+    <circle cx="344" cy="19.5" r="3" fill="#3FB984"/>
+    <text x="388" y="23" text-anchor="end" fill="#A7B0BE" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="1.2">LIVE</text>
+
+    <!-- Subtle Custom Vector Motif: Biomechanical Kinematic Lever Vector -->
+    <g transform="translate(340, 62)" opacity="0.75">
+      <polygon points="20,2 38,16 30,38 10,38 2,16" fill="none" stroke="#1D2432" stroke-width="1"/>
+      <polyline points="8,32 20,10 34,26" fill="none" stroke="#E5A93C" stroke-opacity="0.55" stroke-width="1.3"/>
+      <circle cx="20" cy="10" r="2.5" fill="#E5A93C"/>
+      <circle cx="8" cy="32" r="2" fill="#6E7889"/>
+      <circle cx="34" cy="26" r="2" fill="#6E7889"/>
+    </g>
+
+    <!-- Title & Domain Subtitle -->
+    <text x="24" y="76" fill="#F3F5F8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.3">Gym App</text>
+    <text x="24" y="98" fill="#E5A93C" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.2" font-weight="600">Biomechanical Routine Blueprint &amp; Anatomy Engine</text>
+
+    <!-- 3-Line Authentic Summary -->
+    <text x="24" y="128" fill="#A3ACB9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.6">Synthesizes compound/isolation split blueprints</text>
+    <text x="24" y="148" fill="#A3ACB9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.6">across 870+ exercises with interactive SVG anatomy,</text>
+    <text x="24" y="168" fill="#A3ACB9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.6">fuzzy search, Clerk auth, and Supabase Postgres.</text>
+
+    <!-- Footer Divider & Verified Stack -->
+    <line x1="24" y1="202" x2="388" y2="202" stroke="#1A202B" stroke-width="1"/>
+    <text x="24" y="229" fill="#6E7889" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5">Next.js 16 · Prisma · PostgreSQL · Clerk · Zod</text>
+
+    <!-- Vector Arrow Badge -->
+    <rect x="364" y="213" width="24" height="24" rx="5" fill="#131822" stroke="#252E3E" stroke-width="1"/>
+    <path d="M372.5 228.5 L379.5 221.5 M374 221.5 H379.5 V227" fill="none" stroke="#E5A93C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="411" height="255" rx="10" fill="none" stroke="#212733" stroke-width="1"/>
+</svg>
