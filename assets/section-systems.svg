@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 52" width="846" height="52" role="img" aria-label="02 // Selected Production Systems">
-  <rect x="0.5" y="6.5" width="845" height="40" rx="8" fill="#0B0E14" stroke="#1D232F" stroke-width="1"/>
-  <rect x="22" y="23.5" width="5" height="5" rx="1" fill="#E5A93C"/>
-  <text x="36" y="30" fill="#E6EAF0" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2.2">02 // SELECTED PRODUCTION SYSTEMS</text>
-  <line x1="334" y1="26.5" x2="548" y2="26.5" stroke="#1C222E" stroke-width="1"/>
-  <text x="822" y="30" text-anchor="end" fill="#657080" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" letter-spacing="1.6">DEPLOYED FULL-STACK ARCHITECTURES</text>
-</svg>
