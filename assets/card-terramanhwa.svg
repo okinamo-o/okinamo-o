@@ -23,7 +23,7 @@
     <text x="388" y="23" text-anchor="end" fill="#A7B0BE" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="1.2">LIVE</text>
 
     <!-- Subtle Custom Vector Motif: BullMQ / Redis Concurrent Worker DAG -->
-    <g transform="translate(332, 62)" opacity="0.75">
+    <g transform="translate(344, 58)" opacity="0.75">
       <rect x="0" y="2" width="12" height="9" rx="2" fill="none" stroke="#222B3B" stroke-width="1.1"/>
       <rect x="0" y="16" width="12" height="9" rx="2" fill="none" stroke="#E5A93C" stroke-opacity="0.5" stroke-width="1.1"/>
       <rect x="0" y="30" width="12" height="9" rx="2" fill="none" stroke="#222B3B" stroke-width="1.1"/>
@@ -34,7 +34,7 @@
 
     <!-- Title & Domain Subtitle -->
     <text x="24" y="76" fill="#F3F5F8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.3">TerraManhwa</text>
-    <text x="24" y="98" fill="#E5A93C" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.2" font-weight="600">Asynchronous BullMQ Ingestion &amp; Reader Architecture</text>
+    <text x="24" y="98" fill="#E5A93C" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.2" font-weight="600">BullMQ Worker Pipeline &amp; Reader Architecture</text>
 
     <!-- 3-Line Authentic Summary -->
     <text x="24" y="128" fill="#A3ACB9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.6">Full-stack publishing engine running concurrent</text>

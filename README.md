@@ -20,7 +20,7 @@
   </a>
 </div>
 
-<p align="right">
+<p align="center">
   <sub>
     <a href="https://github.com/okinamo-o/Velox">Source Repository</a> &nbsp;·&nbsp;
     <a href="https://github.com/okinamo-o/Velox/tree/main/patches">29 C++ Engine Patches</a> &nbsp;·&nbsp;
@@ -36,16 +36,16 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/okinamo-o/Pulse-Arena"><img src="./assets/card-pulse-arena.svg" width="404" alt="02 // Pulse Arena — Multi-Sport Live Match Telemetry & Hardened Hub" /></a>
-  <a href="https://github.com/okinamo-o/TerraManhwa"><img src="./assets/card-terramanhwa.svg" width="404" alt="03 // TerraManhwa — Asynchronous BullMQ Ingestion & Reader Architecture" /></a>
+  <a href="https://github.com/okinamo-o/Pulse-Arena"><img src="./assets/card-pulse-arena.svg" width="416" alt="02 // Pulse Arena — Multi-Sport Live Match Telemetry & Hardened Hub" /></a>
+  <a href="https://github.com/okinamo-o/TerraManhwa"><img src="./assets/card-terramanhwa.svg" width="416" alt="03 // TerraManhwa — BullMQ Worker Pipeline & Reader Architecture" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/okinamo-o/gym-app"><img src="./assets/card-gym-app.svg" width="404" alt="04 // Gym App — Biomechanical Routine Blueprint & Anatomy Engine" /></a>
-  <a href="https://github.com/okinamo-o/Dlilek-Mlak"><img src="./assets/card-dlilek-mlak.svg" width="404" alt="05 // Dlilek Mlak — Expected-Value Pricing & Bilingual Tunisian Engine" /></a>
+  <a href="https://github.com/okinamo-o/gym-app"><img src="./assets/card-gym-app.svg" width="416" alt="04 // Gym App — Biomechanical Routine Blueprint & Anatomy Engine" /></a>
+  <a href="https://github.com/okinamo-o/Dlilek-Mlak"><img src="./assets/card-dlilek-mlak.svg" width="416" alt="05 // Dlilek Mlak — Expected-Value Pricing & Bilingual Tunisian Engine" /></a>
 </p>
 
-<p align="right">
+<p align="center">
   <sub>
     Live Production Apps:&nbsp;
     <a href="https://ultrapulsearena.vercel.app/">Pulse Arena ↗</a> &nbsp;·&nbsp;

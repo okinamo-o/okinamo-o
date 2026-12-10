@@ -48,9 +48,9 @@
 
     <text x="36" y="110" fill="#E5A93C" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600">Custom-Compiled Chromium 134 Desktop Engine (Windows x64 &amp; Linux)</text>
 
-    <text x="36" y="140" fill="#A7B0BE" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.2">Native C++ browser fork engineered from upstream Chromium source—stripping</text>
-    <text x="36" y="160" fill="#A7B0BE" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.2">telemetry while introducing background/foreground renderer pool partitioning,</text>
-    <text x="36" y="180" fill="#A7B0BE" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.2">network-pipeline ad blocking, per-session eTLD+1 farbling, and workspaces.</text>
+    <text x="36" y="140" fill="#A7B0BE" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.8">Native C++ browser fork built from Chromium source—stripping</text>
+    <text x="36" y="160" fill="#A7B0BE" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.8">telemetry while adding FG/BG renderer pool partitioning, strict</text>
+    <text x="36" y="180" fill="#A7B0BE" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.8">network-loader ad blocking, eTLD+1 farbling, and workspaces.</text>
 
     <!-- 2x2 Verified Engineering Proof Cards -->
     <!-- Card 1 (Top-Left) -->
