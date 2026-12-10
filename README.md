@@ -9,12 +9,12 @@
 </div>
 <br/><br/>
 <p align="center">
-  <a href="https://ultrapulsearena.vercel.app/"><img src="./assets/pulse-arena.gif" width="49%" alt="Pulse Arena — live sports hub" /></a>
-  <a href="https://terramanhwa.vercel.app"><img src="./assets/terramanhwa.gif" width="49%" alt="TerraManhwa — manhwa reader" /></a>
+  <a href="https://ultrapulsearena.vercel.app/"><img src="./assets/pulse-arena.gif" width="414" alt="Pulse Arena — live sports hub" /></a>
+  <a href="https://terramanhwa.vercel.app"><img src="./assets/terramanhwa.gif" width="414" alt="TerraManhwa — manhwa reader" /></a>
 </p>
 <p align="center">
-  <a href="https://gym-app-one-lilac.vercel.app"><img src="./assets/gym-app.gif" width="49%" alt="Gym App — workout builder" /></a>
-  <a href="https://dlilek-mlak.vercel.app"><img src="./assets/dlilek-mlak.gif" width="49%" alt="Dlilek Mlak — Tunisian game show" /></a>
+  <a href="https://gym-app-one-lilac.vercel.app"><img src="./assets/gym-app.gif" width="414" alt="Gym App — workout builder" /></a>
+  <a href="https://dlilek-mlak.vercel.app"><img src="./assets/dlilek-mlak.gif" width="414" alt="Dlilek Mlak — Tunisian game show" /></a>
 </p>
 <p align="center"><sub>
   <a href="https://github.com/okinamo-o/Pulse-Arena">Pulse Arena</a> · <a href="https://github.com/okinamo-o/TerraManhwa">TerraManhwa</a> · <a href="https://github.com/okinamo-o/gym-app">Gym App</a> · <a href="https://github.com/okinamo-o/Dlilek-Mlak">Dlilek Mlak</a> &nbsp;—&nbsp; click a preview to open it live
